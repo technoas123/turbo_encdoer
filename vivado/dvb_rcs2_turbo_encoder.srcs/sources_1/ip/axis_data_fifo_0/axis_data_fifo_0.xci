@@ -3,7 +3,7 @@
   "ip_inst": {
     "xci_name": "axis_data_fifo_0",
     "component_reference": "xilinx.com:ip:axis_data_fifo:2.0",
-    "ip_revision": "15",
+    "ip_revision": "16",
     "gen_directory": "../../../../dvb_rcs2_turbo_encoder.gen/sources_1/ip/axis_data_fifo_0",
     "parameters": {
       "component_parameters": {
@@ -66,12 +66,12 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
-        "IPREVISION": [ { "value": "15" } ],
+        "IPREVISION": [ { "value": "16" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../dvb_rcs2_turbo_encoder.gen/sources_1/ip/axis_data_fifo_0" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
-        "SWVERSION": [ { "value": "2024.2" } ],
+        "SWVERSION": [ { "value": "2024.2.2" } ],
         "SYNTHESISFLOW": [ { "value": "OUT_OF_CONTEXT" } ]
       }
     },
